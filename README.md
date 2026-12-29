@@ -8,7 +8,7 @@
 首次发布成功后，在 Arcane 的项目模板 → 管理注册表中添加：
 
 ```text
-https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/registry.json
+https://raw.githubusercontent.com/<GitHub-owner>/<repo>/main/dist/registry.json
 ```
 
 请先在 GitHub Actions 手动运行 **Sync Arcane registry**，确认绿色通过。
@@ -22,7 +22,9 @@ Actions 每天 03:23（北京时间）自动同步，也支持手动运行。
 - MySQL、Redis 按上游每个 major.minor 系列选择最新补丁版本。
 - Apache Kafka 采用官方镜像单节点 KRaft，默认 loopback 访问；不是生产 HA 集群。
 - MySQL 旧版只用于遗留兼容测试；密码必须自行填写。
-- 自动适配其他简单应用：版本固定、只使用具名卷、简单端口、无预置配置文件、无外部网络、无自定义生命周期脚本或凭据。
+- 独立适配 MariaDB、MongoDB、Valkey、Qdrant、Meilisearch、RustFS、n8n、Neo4j、Grafana，初始化密钥不预填。
+- 自动适配其他简单应用：版本固定、简单端口、无外部网络、无自定义生命周期脚本或凭据。允许明确属于应用的空目录转换为项目命名卷，禁止预置配置、宿主机路径、软链接、目录重叠及未知挂载。
+- 命名卷不自动继承 1Panel 原有数据目录；镜像实际写权限、初始化与功能仍需部署验证。
 - 不兼容的模板记录到 `dist/report.json`，不为了数量强行发布。
 - 不执行上游安装脚本、不部署应用、不申请宿主机权限。CI 仅运行 `docker compose config --quiet`，不 pull/up。
 - 默认发布端口仅监听 127.0.0.1；需远程访问时修改 BIND_IP 为宿主机内网 IP，并限制访问。
@@ -39,8 +41,8 @@ python -m unittest discover -s tests -v
 git clone --depth 1 --branch dev --filter=blob:none --sparse https://github.com/1Panel-dev/appstore.git upstream
 git -C upstream sparse-checkout set apps
 python sync.py --source upstream --output dist \
-  --base-url https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist \
-  --repo-url https://github.com/caden-cjs/arcane-appstore-cn \
+  --base-url https://raw.githubusercontent.com/YOUR_NAME/arcane-appstore-cn/main/dist \
+  --repo-url https://github.com/YOUR_NAME/arcane-appstore-cn \
   --require-compose
 ```
 
