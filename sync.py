@@ -18,6 +18,17 @@ VERSION = re.compile(r"^\d+\.\d+\.\d+$")
 VAR = re.compile(r"(?<!\$)\$\{([A-Za-z_][A-Za-z0-9_]*)([^}]*)\}")
 SECRET = re.compile(r"PASSWORD|PASSWD|SECRET|TOKEN|API_KEY|PRIVATE_KEY|ACCESS_KEY", re.I)
 CORE = {"mysql", "redis", "kafka-apache"}
+ADAPTED = {
+    "mariadb", "mongodb", "valkey", "qdrant", "meilisearch",
+    "rustfs", "n8n", "neo4j", "grafana",
+}
+# Only application-owned, unseeded directories. Never consume arbitrary host paths.
+DATA_DIRS = {
+    "data", "db", "database", "storage", "store", "logs", "log", "cache",
+    "config", "conf", "work", "uploads", "upload", "downloads", "download",
+    "snapshots", "backup", "backups", "media", "plugins", "dumps", "assets",
+}
+
 UPSTREAM = "https://github.com/1Panel-dev/appstore"
 ALLOWED_SERVICE = {
     "image", "restart", "environment", "ports", "volumes", "networks", "command",
@@ -101,6 +112,125 @@ def compose_core(app, image, ver):
         return {"services":{"kafka":service},"volumes":{"data":{}}}, {"BIND_IP":"127.0.0.1","APP_PORT":"9092","KAFKA_ADVERTISED_HOST":"127.0.0.1","KAFKA_CLUSTER_ID":""}
     raise Skip("unsupported core")
 
+def compose_adapted(app, image):
+    """Standalone recipes reviewed against upstream images and container paths.
+    These deliberately do not execute 1Panel's host lifecycle scripts.
+    """
+    image_patterns = {
+        "mariadb": r"mariadb:\d+\.\d+\.\d+",
+        "mongodb": r"mongo:\d+\.\d+\.\d+",
+        "valkey": r"valkey/valkey:\d+\.\d+\.\d+",
+        "qdrant": r"qdrant/qdrant:v\d+\.\d+\.\d+",
+        "meilisearch": r"getmeili/meilisearch:v\d+\.\d+\.\d+",
+        "rustfs": r"rustfs/rustfs:\d+\.\d+\.\d+",
+        "n8n": r"n8nio/n8n:\d+\.\d+\.\d+",
+        "neo4j": r"neo4j:\d+\.\d+\.\d+",
+        "grafana": r"grafana/grafana:\d+\.\d+\.\d+",
+    }
+    if not re.fullmatch(image_patterns[app], image):
+        raise Skip("unexpected image for standalone adapter")
+    env = {"BIND_IP": "127.0.0.1"}
+    service = {"image": image, "restart": "unless-stopped"}
+    volumes = {}
+    settings = {}
+    def port(key, number, target=None):
+        env[key] = str(number)
+        service.setdefault("ports", []).append(f"${{BIND_IP:-127.0.0.1}}:${{{key}:-{number}}}:{target or number}")
+    def volume(key, target):
+        volumes[key] = {}
+        service.setdefault("volumes", []).append(f"{key}:{target}")
+    def required(key):
+        env[key] = ""
+        return f"${{{key}:?Set {key} before deployment}}"
+    if app == "mariadb":
+        port("APP_PORT",3306); volume("data","/var/lib/mysql")
+        settings["MARIADB_ROOT_PASSWORD"] = required("MARIADB_ROOT_PASSWORD")
+    elif app == "mongodb":
+        port("APP_PORT",27017); volume("data","/data/db")
+        env["MONGO_INITDB_ROOT_USERNAME"] = "admin"
+        settings["MONGO_INITDB_ROOT_USERNAME"] = "${MONGO_INITDB_ROOT_USERNAME:-admin}"
+        settings["MONGO_INITDB_ROOT_PASSWORD"] = required("MONGO_INITDB_ROOT_PASSWORD")
+    elif app == "valkey":
+        port("APP_PORT",6379); volume("data","/data")
+        service["command"] = ["valkey-server","--appendonly","yes","--requirepass", required("VALKEY_PASSWORD")]
+    elif app == "qdrant":
+        port("APP_PORT",6333); port("GRPC_PORT",6334)
+        volume("data","/qdrant/storage"); volume("snapshots","/qdrant/snapshots")
+        settings["QDRANT__SERVICE__API_KEY"] = required("QDRANT_API_KEY")
+    elif app == "meilisearch":
+        port("APP_PORT",7700); volume("data","/meili_data")
+        settings.update(MEILI_MASTER_KEY=required("MEILI_MASTER_KEY"), MEILI_ENV="production", MEILI_NO_ANALYTICS="true")
+    elif app == "rustfs":
+        port("APP_PORT",9000); port("CONSOLE_PORT",9001); volume("data","/data")
+        settings.update(RUSTFS_ACCESS_KEY=required("RUSTFS_ACCESS_KEY"), RUSTFS_SECRET_KEY=required("RUSTFS_SECRET_KEY"), RUSTFS_CONSOLE_ENABLE="true")
+    elif app == "n8n":
+        port("APP_PORT",5678); volume("data","/home/node/.n8n")
+        settings["N8N_ENCRYPTION_KEY"] = required("N8N_ENCRYPTION_KEY")
+        # Keep upstream application's secure-cookie default; use HTTPS for remote access.
+        settings["GENERIC_TIMEZONE"] = "${TZ:-Asia/Shanghai}"
+        env["TZ"] = "Asia/Shanghai"
+    elif app == "neo4j":
+        port("APP_PORT",7474); port("BOLT_PORT",7687)
+        volume("data","/data"); volume("logs","/logs")
+        settings["NEO4J_AUTH"] = "neo4j/" + required("NEO4J_PASSWORD")
+    elif app == "grafana":
+        port("APP_PORT",3000); volume("data","/var/lib/grafana")
+        settings["GF_SECURITY_ADMIN_PASSWORD"] = required("GRAFANA_ADMIN_PASSWORD")
+    if settings:
+        service["environment"] = settings
+    return {"services": {app: service}, "volumes": volumes}, env
+
+
+def convert_volumes(doc, service, path, converted):
+    declared = doc.setdefault("volumes", {})
+    if not isinstance(declared, dict):
+        raise Skip("unsupported volume declarations")
+    mounts = []
+    for mount in service.get("volumes", []):
+        if not isinstance(mount, str):
+            raise Skip("long volume syntax requires review")
+        parts = mount.split(":")
+        if len(parts) not in (2,3):
+            raise Skip("bind mount or anonymous volume requires review")
+        source, target = parts[:2]
+        mode = parts[2] if len(parts) == 3 else None
+        if mode not in (None, "rw", "ro"):
+            raise Skip("nonstandard volume mode")
+        if source in declared and re.fullmatch(r"[a-zA-Z0-9_-]+", source):
+            mounts.append(mount)
+            continue
+        # Explicit local directories only, with no traversal or interpolation.
+        if not re.fullmatch(r"\./[A-Za-z0-9_-]+(?:/[A-Za-z0-9_-]+)*", source):
+            raise Skip("bind mount or anonymous volume requires review")
+        relative = Path(source)
+        if relative.name.lower() not in DATA_DIRS or not re.fullmatch(r"/[A-Za-z0-9_./-]+", target) or ".." in Path(target).parts or "." in Path(target.rstrip("/")).name:
+            raise Skip("bind mount or anonymous volume requires review")
+        if target.rstrip("/") in {"/", "/etc", "/usr", "/var", "/run", "/lib", "/bin", "/proc", "/sys", "/dev", "/root", "/home"}:
+            raise Skip("sensitive mount target")
+        # No symlink parents, seeded files, executable initialization, or file mounts.
+        current = path
+        for part in relative.parts:
+            current = current / part
+            if current.is_symlink() or (current.exists() and not current.is_dir()):
+                raise Skip("bind source is not a plain directory")
+        if current.exists():
+            for item in current.rglob("*"):
+                if item.is_symlink() or (not item.is_dir() and item.name != ".gitkeep"):
+                    raise Skip("seeded directory requires review")
+        # Do not split a parent and child directory into independent volumes.
+        if any(other != relative and (other in relative.parents or relative in other.parents) for other in converted):
+            raise Skip("overlapping bind directories require review")
+        if relative not in converted:
+            key = "local_" + hashlib.sha256(str(relative).encode()).hexdigest()[:12]
+            if key in declared:
+                raise Skip("generated volume name collision")
+            converted[relative] = key
+            declared[key] = {}
+        mounts.append(":".join([converted[relative], target] + ([mode] if mode else [])))
+    if "volumes" in service:
+        service["volumes"] = mounts
+
+
 def generic(doc, vmeta, path):
     if set(doc) - {"version", "name", "services", "networks", "volumes"}:
         raise Skip("unsupported compose top-level key")
@@ -108,6 +238,7 @@ def generic(doc, vmeta, path):
         raise Skip("no services")
     if (path / "scripts").exists() and any((path / "scripts").glob("*.sh")):
         raise Skip("requires lifecycle script review")
+    converted = {}
     for name, s in doc["services"].items():
         if not isinstance(s, dict) or set(s) - ALLOWED_SERVICE:
             raise Skip("unsupported service options")
@@ -126,13 +257,7 @@ def generic(doc, vmeta, path):
             labels.pop("createdBy", None)
         elif labels:
             raise Skip("list-style labels require review")
-        # Only app-owned named volumes; never copy config file mounts or host paths.
-        for volume in s.get("volumes", []):
-            if not isinstance(volume, str):
-                raise Skip("long volume syntax requires review")
-            source = volume.split(":", 1)[0]
-            if ":" not in volume or not re.fullmatch(r"[a-zA-Z0-9_-]+", source) or source not in doc.get("volumes", {}):
-                raise Skip("bind mount or anonymous volume requires review")
+        convert_volumes(doc, s, path, converted)
         # Reject embedded credentials and env-file dependencies; only dedicated adapters
         # handle credentials. Also reject explicit runtime shell entrypoints/commands.
         env_map = s.get("environment", {})
@@ -225,12 +350,17 @@ def generate(source, output, base, repo, revision, schema, require_compose=False
                         seen.add(major_minor)
             else:
                 selected = versions[:1]
+            if not selected:
+                skipped.append({"app":app.name,"reason":"no supported numeric version with compose"})
             for ver in selected:
                 try:
                     doc = read_yaml(ver / "docker-compose.yml")
                     if app.name in CORE:
                         image = next(iter(doc["services"].values()))["image"]
                         compose, env = compose_core(app.name, image, ver.name)
+                    elif app.name in ADAPTED:
+                        image = next(iter(doc["services"].values()))["image"]
+                        compose, env = compose_adapted(app.name, image)
                     else:
                         compose, env = generic(doc, read_yaml(ver / "data.yml"), ver)
                     slug = app.name + "-" + ver.name.replace(".", "-")
@@ -249,6 +379,14 @@ def generate(source, output, base, repo, revision, schema, require_compose=False
                     if app.name == "mysql" and version_key(ver)[:2] < (8, 0):
                         cn += "（旧版本，仅兼容测试）"
                         notes += " 此 MySQL 系列已停止常规维护，不建议新生产部署。"
+                    if app.name in ADAPTED:
+                        notes += " 独立部署适配版，使用命名卷；不兼容直接迁移 1Panel 数据目录。"
+                    if app.name == "n8n":
+                        notes += " 保留加密密钥，远程访问请配置 HTTPS。"
+                    if app.name == "meilisearch":
+                        notes += " 主密钥至少 16 字节。"
+                    if app.name == "neo4j":
+                        notes += " 密码至少 8 个字符。"
                     if app.name == "kafka-apache":
                         notes += " 单节点 KRaft、PLAINTEXT 无认证；仅可信网络使用。先生成 Cluster ID 并固定保存，内网客户端需正确设置 advertised host。"
                     compose_text = f"# Adapted from {source_url}\n" + yaml.safe_dump(compose, allow_unicode=True, sort_keys=False)
