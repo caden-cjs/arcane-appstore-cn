@@ -1,0 +1,38 @@
+name: Sync Arcane registry
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 19 * * *'
+  push:
+    branches: [main]
+    paths: [sync.py, schema.json, requirements.txt, 'tests/**', '.github/workflows/sync.yml']
+permissions:
+  contents: write
+concurrency:
+  group: arcane-registry-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - name: Fetch official 1Panel appstore
+        run: git clone --depth 1 --branch dev --filter=blob:none --sparse https://github.com/1Panel-dev/appstore.git upstream && git -C upstream sparse-checkout set apps
+      - name: Convert and validate
+        env:
+          REPOSITORY: ${{ github.repository }}
+        run: python sync.py --source upstream --output dist --base-url "https://raw.githubusercontent.com/${REPOSITORY}/main/dist" --repo-url "https://github.com/${REPOSITORY}" --require-compose
+      - name: Publish registry on main
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add dist
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'chore: sync validated Arcane templates'
+          git push origin HEAD:main

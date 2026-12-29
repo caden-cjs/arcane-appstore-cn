@@ -8,7 +8,7 @@
 首次发布成功后，在 Arcane 的项目模板 → 管理注册表中添加：
 
 ```text
-https://raw.githubusercontent.com/<GitHub-owner>/<repo>/main/dist/registry.json
+https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/registry.json
 ```
 
 请先在 GitHub Actions 手动运行 **Sync Arcane registry**，确认绿色通过。
@@ -39,8 +39,8 @@ python -m unittest discover -s tests -v
 git clone --depth 1 --branch dev --filter=blob:none --sparse https://github.com/1Panel-dev/appstore.git upstream
 git -C upstream sparse-checkout set apps
 python sync.py --source upstream --output dist \
-  --base-url https://raw.githubusercontent.com/YOUR_NAME/arcane-appstore-cn/main/dist \
-  --repo-url https://github.com/YOUR_NAME/arcane-appstore-cn \
+  --base-url https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist \
+  --repo-url https://github.com/caden-cjs/arcane-appstore-cn \
   --require-compose
 ```
 
