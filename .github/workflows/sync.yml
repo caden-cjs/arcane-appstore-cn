@@ -2,6 +2,7 @@ name: Sync Arcane registry
 on:
   workflow_dispatch:
   schedule:
+    # 03:23 Beijing time (UTC+08:00), daily.
     - cron: '23 19 * * *'
   push:
     branches: [main]
