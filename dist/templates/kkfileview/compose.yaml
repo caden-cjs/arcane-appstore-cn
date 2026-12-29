@@ -1,0 +1,10 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/kkfileview/5.0.3
+services:
+  kkfileview:
+    image: registry.cn-hangzhou.aliyuncs.com/jeecgdocker/kkfileview:5.0.3
+    restart: always
+    environment:
+      KK_TRUST_HOST: ${KK_TRUST_HOST:-default}
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_HTTP}:8012
+    labels: {}

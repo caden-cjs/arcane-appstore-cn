@@ -1,0 +1,27 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/redis/7.4.12
+services:
+  redis:
+    image: redis:7.4.12
+    restart: unless-stopped
+    command:
+    - redis-server
+    - --appendonly
+    - 'yes'
+    - --requirepass
+    - ${REDIS_PASSWORD:?Set a strong Redis password}
+    environment:
+      REDISCLI_AUTH: ${REDIS_PASSWORD:?Set a strong Redis password}
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${APP_PORT:-6379}:6379
+    volumes:
+    - data:/data
+    healthcheck:
+      test:
+      - CMD
+      - redis-cli
+      - ping
+      interval: 10s
+      timeout: 5s
+      retries: 5
+volumes:
+  data: {}

@@ -1,0 +1,12 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/zabbix-agent/7.4.5
+services:
+  zabbix-agent:
+    image: zabbix/zabbix-agent:alpine-7.4.5
+    restart: always
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_AGENT}:10050
+    environment:
+    - ZBX_HOSTNAME=${ZABBIX_HOSTNAME}
+    - ZBX_SERVER_HOST=${ZABBIX_SERVER}
+    - ZBX_SERVER_PORT=${ZABBIX_SERVER_PORT}
+    labels: {}

@@ -1,0 +1,9 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/sentinel-dashboard/1.8.10
+services:
+  sentinel-dashboard:
+    image: bladex/sentinel-dashboard:1.8.10
+    restart: always
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_HTTP}:8858
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_COMMUNICATION}:8719
+    labels: {}

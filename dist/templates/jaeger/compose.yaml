@@ -1,0 +1,8 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/jaeger/1.76.0
+services:
+  jaeger:
+    image: jaegertracing/all-in-one:1.76.0
+    restart: always
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_HTTP}:16686
+    labels: {}

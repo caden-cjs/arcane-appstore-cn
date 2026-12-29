@@ -1,0 +1,1001 @@
+{
+  "source": "https://github.com/1Panel-dev/appstore",
+  "revision": "725ec70a07be507f90ff36ea4365462aa560103c",
+  "published": 20,
+  "skipped": [
+    {
+      "app": "1panel-mcp",
+      "version": "2.0.2",
+      "reason": "credential-bearing environment requires review"
+    },
+    {
+      "app": "2fauth",
+      "version": "10.0.0",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "adguardhome",
+      "version": "1.0.3",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "affine",
+      "version": "0.27.5",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "ai-gateway",
+      "version": "1.8.3",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "ai-portal",
+      "version": "2.1.3",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "alist",
+      "version": "3.70.0",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "answer",
+      "version": "2.0.4",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "arcadia",
+      "version": "1.3.0",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "archivebox",
+      "version": "0.9.77",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "astrbot",
+      "version": "4.30.5",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "audiobookshelf",
+      "version": "2.39.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "beszel",
+      "version": "0.21.2",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "bethunex",
+      "version": "6.8.3",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "bettafish",
+      "version": "3.0.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "bililive-go",
+      "version": "0.8.4",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "blinko",
+      "version": "1.8.9",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "browserless",
+      "version": "2.68.0",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "bytebase",
+      "version": "3.26.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "caddy",
+      "version": "2.11.9",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "calibre-web",
+      "version": "5.33.2",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "casdoor",
+      "version": "4.38.0",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "certd",
+      "version": "1.48.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "certimate",
+      "version": "0.4.43",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "changedetectionio",
+      "version": "0.71.5",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "chatgpt-next-web",
+      "version": "2.16.1",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "clawswarm",
+      "version": "1.0.5",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "cliproxyapi",
+      "version": "8.1.39",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "cloudbeaver",
+      "version": "26.3.1",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "cloudflared",
+      "version": "2026.12.2",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "cloudreve",
+      "version": "4.20.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "code-server",
+      "version": "4.151.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "comfyui",
+      "version": "0.48.0",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "consul",
+      "version": "2.1.1",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "convertx",
+      "version": "0.20.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "copaw",
+      "version": "2.3.1",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "crawl4ai",
+      "version": "0.9.7",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "dashy",
+      "version": "4.10.10",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "dataease",
+      "version": "3.3.1",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "dbhub",
+      "version": "2.9.0",
+      "reason": "custom command requires review"
+    },
+    {
+      "app": "dbx",
+      "version": "0.6.85",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "ddns-go",
+      "version": "6.18.5",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "discourse",
+      "version": "3.5.0",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "docker-registry",
+      "version": "3.1.5",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "dockge",
+      "version": "1.5.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "docmost",
+      "version": "0.98.2",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "domain-admin",
+      "version": "1.6.80",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "dragonfly",
+      "version": "2.2.1",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "easyimage2",
+      "version": "2.8.7",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "easytier",
+      "version": "2.7.2",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "elasticsearch",
+      "version": "9.6.0",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "emqx",
+      "version": "6.3.4",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "esphome",
+      "version": "2026.12.2",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "ezbookkeeping",
+      "version": "2.2.0",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "filebrowser",
+      "version": "2.63.23",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "filecodebox",
+      "version": "2.12.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "firefly-iii",
+      "version": "6.4.2",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "flarum",
+      "version": "2.0.2",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "focalboard",
+      "version": "7.11.4",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "forgejo",
+      "version": "17.0.5",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "forgejo-runner",
+      "version": "13.3.0",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "freshrss",
+      "version": "1.31.1",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "gatus",
+      "version": "5.38.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "ghost",
+      "version": "6.85.1",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "gitea",
+      "version": "28.5.0",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "glance",
+      "version": "0.8.9",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "gotify",
+      "version": "3.2.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "grafana",
+      "version": "13.4.1",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "gsmanager",
+      "version": "3.14.3",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "halo",
+      "version": "2.28.1",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "harness",
+      "version": "3.3.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "heimdall",
+      "version": "2.8.9",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "hermes-agent",
+      "version": "1.1.1",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "home-assistant",
+      "version": "2026.12.3",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "homepage",
+      "version": "2.11.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "influxdb",
+      "version": "3.12.4",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "jellyfin",
+      "version": "10.11.11",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "jumpserver",
+      "version": "5.3.0",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "kafka",
+      "reason": "Use kafka-apache adapter; Bitnami variation not reviewed"
+    },
+    {
+      "app": "kavita",
+      "version": "0.9.2",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "keycloak",
+      "version": "26.8.4",
+      "reason": "credential-bearing environment requires review"
+    },
+    {
+      "app": "keydb",
+      "version": "6.3.4",
+      "reason": "unversioned or dynamic image"
+    },
+    {
+      "app": "kibana",
+      "version": "9.6.0",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "kirara-agent",
+      "version": "3.2.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "kodbox",
+      "version": "1.72.02",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "koishi",
+      "version": "1.16.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "komari",
+      "version": "1.7.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "komga",
+      "version": "1.30.3",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "kubepi",
+      "version": "2.0.3",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "langbot",
+      "version": "4.12.4",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "langflow",
+      "version": "1.14.1",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "laya-server",
+      "version": "0.1.2",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "lobe-chat",
+      "version": "1.143.3",
+      "reason": "credential-bearing environment requires review"
+    },
+    {
+      "app": "logstash",
+      "version": "9.6.0",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "logto",
+      "version": "1.46.0",
+      "reason": "custom command requires review"
+    },
+    {
+      "app": "maddy-mail",
+      "version": "0.9.8",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "magpie",
+      "version": "0.1.7905",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "mailserver",
+      "version": "18.1.2",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "manticoresearch",
+      "version": "32.1.3",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "mariadb",
+      "version": "11.8.10",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "mattermost",
+      "version": "12.2.1",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "maxkb",
+      "version": "3.0.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "mblog",
+      "version": "1.1.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "meilisearch",
+      "version": "1.60.2",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "memcached",
+      "version": "1.6.22",
+      "reason": "custom command requires review"
+    },
+    {
+      "app": "memos",
+      "version": "26.11.3",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "metabase",
+      "version": "0.66.3",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "miniflux",
+      "version": "2.3.7",
+      "reason": "credential-bearing environment requires review"
+    },
+    {
+      "app": "mkdocs-material",
+      "version": "9.8.3",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "mliev-dwz",
+      "version": "2.25.0",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "mongodb",
+      "version": "8.3.18",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "music-tag-web",
+      "version": "2.8.3",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "n8n",
+      "version": "2.49.9",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "nacos",
+      "version": "3.3.1",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "nats",
+      "version": "2.15.4",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "navidrome",
+      "version": "0.66.0",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "neo4j",
+      "version": "5.26.35",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "netdata",
+      "version": "2.13.1",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "new-api",
+      "version": "0.13.2",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "newsnow",
+      "version": "0.0.41",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "nextcloud",
+      "version": "35.0.4",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "nexus",
+      "version": "3.99.2",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "nezha",
+      "version": "2.15.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "nginx-proxy-manager",
+      "version": "2.17.1",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "nocobase",
+      "version": "2.2.66",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "nocodb",
+      "version": "0.301.5",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "node",
+      "version": "26.15.1",
+      "reason": "unversioned or dynamic image"
+    },
+    {
+      "app": "node-exporter",
+      "version": "1.13.1",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "node-red",
+      "version": "5.0.12",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "nodebb",
+      "version": "4.17.3",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "npc",
+      "version": "0.26.35",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "nps",
+      "version": "0.26.35",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "ntfy",
+      "version": "2.39.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "octop",
+      "version": "1.0.3",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "ollama",
+      "version": "0.40.26",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "ollama-webui",
+      "version": "0.14.3",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "onedev",
+      "version": "17.2.13",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "open-design",
+      "version": "0.27.4",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "open-notebook",
+      "version": "1.16.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "openclaw",
+      "version": "2026.12.21",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "opengist",
+      "version": "1.16.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "openldap",
+      "version": "2.6.10",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "openlist",
+      "version": "4.2.10",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "openobserve",
+      "version": "1.3.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "outline",
+      "version": "1.14.1",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "palworld",
+      "version": "2.8.3",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "palworld-server-tool",
+      "version": "0.12.2",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "php5",
+      "version": "5.6.41",
+      "reason": "unversioned or dynamic image"
+    },
+    {
+      "app": "php7",
+      "version": "7.4.34",
+      "reason": "unversioned or dynamic image"
+    },
+    {
+      "app": "php8",
+      "version": "8.6.1",
+      "reason": "unversioned or dynamic image"
+    },
+    {
+      "app": "phpmyadmin",
+      "version": "5.2.3",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "planka",
+      "version": "2.3.1",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "prometheus",
+      "version": "3.17.0",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "python",
+      "version": "3.15.0",
+      "reason": "unversioned or dynamic image"
+    },
+    {
+      "app": "qbittorrent",
+      "version": "5.3.2",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "qdrant",
+      "version": "1.21.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "rocketmq",
+      "version": "5.5.0",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "rustdesk",
+      "version": "1.1.16",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "rustfs",
+      "version": "1.1.0",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "searxng",
+      "version": "2026.12.26",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "sglang",
+      "version": "0.5.23",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "showdoc",
+      "version": "3.9.13",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "siyuan",
+      "version": "3.9.1",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "snipe-it",
+      "version": "8.8.7",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "sqlbot",
+      "version": "1.10.4",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "starrocks",
+      "version": "4.2.1",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "stirling-pdf",
+      "version": "3.6.3",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "sub2api",
+      "version": "0.2.33",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "sun-panel",
+      "version": "2.0.2",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "synapse",
+      "version": "1.167.1",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "tailchat",
+      "version": "1.11.23",
+      "reason": "credential-bearing environment requires review"
+    },
+    {
+      "app": "teamspeak",
+      "version": "3.13.9",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "tinyrdm",
+      "version": "1.2.7",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "tomcat",
+      "version": "10.1.43",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "trendradar",
+      "version": "6.13.0",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "trilium",
+      "version": "0.109.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "twenty",
+      "version": "2.75.3",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "twikoo",
+      "version": "2.0.22",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "umami",
+      "version": "3.5.1",
+      "reason": "credential-bearing environment requires review"
+    },
+    {
+      "app": "upage",
+      "version": "2.0.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "uptime-kuma",
+      "version": "2.5.13",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "valkey",
+      "version": "9.0.9",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "vane",
+      "version": "1.12.2",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "verdaccio",
+      "version": "7.2.0",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "waline",
+      "version": "1.45.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "wallos",
+      "version": "6.2.1",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "watchtower",
+      "version": "1.26.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "wg-easy",
+      "version": "15.5.0",
+      "reason": "unsupported service options"
+    },
+    {
+      "app": "wikijs",
+      "version": "3.13.0",
+      "reason": "unresolved variable: PANEL_DB_PORT"
+    },
+    {
+      "app": "wordpress",
+      "version": "7.2.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "xiaomusic",
+      "version": "0.6.1",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "xinference",
+      "version": "5.1.0",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "yourls",
+      "version": "1.10.6",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "zabbix-proxy",
+      "version": "7.4.5",
+      "reason": "credential-bearing environment requires review"
+    },
+    {
+      "app": "zabbix-server",
+      "version": "7.4.5",
+      "reason": "credential-bearing environment requires review"
+    },
+    {
+      "app": "zabbix-xinchuang-edition",
+      "version": "7.0.27",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "zeroclaw",
+      "version": "0.9.1",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "zfile",
+      "version": "5.1.6",
+      "reason": "bind mount or anonymous volume requires review"
+    },
+    {
+      "app": "zitadel",
+      "version": "4.19.4",
+      "reason": "requires lifecycle script review"
+    }
+  ]
+}

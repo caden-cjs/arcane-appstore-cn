@@ -1,0 +1,290 @@
+{
+  "$schema": "https://registry.getarcane.app/schema.json",
+  "name": "Arcane 中文应用商店",
+  "description": "1Panel 应用模板独立适配，自动同步",
+  "version": "1.0.0",
+  "author": "Arcane AppStore CN",
+  "url": "https://github.com/caden-cjs/arcane-appstore-cn",
+  "templates": [
+    {
+      "id": "cyberchef",
+      "name": "CyberChef 11.7.0",
+      "description": "浏览器中的数据编码、解码与分析工具。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。",
+      "version": "11.7.0",
+      "author": "1Panel-dev / Arcane AppStore CN",
+      "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/cyberchef/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/cyberchef/.env.example",
+      "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/cyberchef/README.md",
+      "content_hash": "6b7d4fa88eaf68905d0763bded21ccc598d2b2a67ce35c715723cec40a09813d",
+      "tags": [
+        "tool"
+      ]
+    },
+    {
+      "id": "drawio",
+      "name": "Draw.io 33.0.9",
+      "description": "用于一般图表绘制的 JavaScript 客户端编辑器。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。",
+      "version": "33.0.9",
+      "author": "1Panel-dev / Arcane AppStore CN",
+      "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/drawio/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/drawio/.env.example",
+      "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/drawio/README.md",
+      "content_hash": "ce4546c42b699bf500ceefee6e944f0357139a13b84474cc3256e4c0872c6e1d",
+      "tags": [
+        "tool"
+      ]
+    },
+    {
+      "id": "jaeger",
+      "name": "Jaeger 1.76.0",
+      "description": "分布式追踪系统。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。",
+      "version": "1.76.0",
+      "author": "1Panel-dev / Arcane AppStore CN",
+      "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/jaeger/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/jaeger/.env.example",
+      "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/jaeger/README.md",
+      "content_hash": "0e751c98175fa172671607b8ea3e717ff1d6055a475a8fad9e24af491a4b2280",
+      "tags": [
+        "middleware"
+      ]
+    },
+    {
+      "id": "kafka-apache",
+      "name": "Kafka (Apache) 4.4.0",
+      "description": "采用 Apache Kafka 官方镜像的事件流平台。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。 单节点 KRaft、PLAINTEXT 无认证；仅可信网络使用。先生成 Cluster ID 并固定保存，内网客户端需正确设置 advertised host。",
+      "version": "4.4.0",
+      "author": "1Panel-dev / Arcane AppStore CN",
+      "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/kafka-apache/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/kafka-apache/.env.example",
+      "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/kafka-apache/README.md",
+      "content_hash": "122dca1035d4db33d4b839eda4179cff0d7e7fe98f9c860c45af283dec858f4e",
+      "tags": [
+        "middleware"
+      ]
+    },
+    {
+      "id": "kkfileview",
+      "name": "kkFileView 5.0.3",
+      "description": "基于 Spring-Boot 的通用文件在线预览项目。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。",
+      "version": "5.0.3",
+      "author": "1Panel-dev / Arcane AppStore CN",
+      "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/kkfileview/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/kkfileview/.env.example",
+      "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/kkfileview/README.md",
+      "content_hash": "306bafe9fbe1b45fd74284338bbb22fe5e453f5e46361e305174e3aaa5f82422",
+      "tags": [
+        "tool"
+      ]
+    },
+    {
+      "id": "linux-command",
+      "name": "Linux Command 1.22.0",
+      "description": "Linux 命令大全搜索工具。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。",
+      "version": "1.22.0",
+      "author": "1Panel-dev / Arcane AppStore CN",
+      "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/linux-command/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/linux-command/.env.example",
+      "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/linux-command/README.md",
+      "content_hash": "40179360073db621dd81806839aad55af6d8f5d128363b4256eceb2eae14c1f1",
+      "tags": [
+        "devtool"
+      ]
+    },
+    {
+      "id": "mysql-5-6",
+      "name": "MySQL 5.6.51（旧版本，仅兼容测试）",
+      "description": "开源关系型数据库。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。 此 MySQL 系列已停止常规维护，不建议新生产部署。",
+      "version": "5.6.51",
+      "author": "1Panel-dev / Arcane AppStore CN",
+      "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-5-6/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-5-6/.env.example",
+      "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-5-6/README.md",
+      "content_hash": "1db35ae8d92d2e82a6cc3a8da370777e4475f7ad8181bbb18111ae804a303783",
+      "tags": [
+        "database"
+      ]
+    },
+    {
+      "id": "mysql-5-7",
+      "name": "MySQL 5.7.44（旧版本，仅兼容测试）",
+      "description": "开源关系型数据库。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。 此 MySQL 系列已停止常规维护，不建议新生产部署。",
+      "version": "5.7.44",
+      "author": "1Panel-dev / Arcane AppStore CN",
+      "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-5-7/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-5-7/.env.example",
+      "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-5-7/README.md",
+      "content_hash": "8cc045b45bc936047479dd428f43ea98fb34892626d99968dd38c30736ac12d4",
+      "tags": [
+        "database"
+      ]
+    },
+    {
+      "id": "mysql-8-0",
+      "name": "MySQL 8.0.46",
+      "description": "开源关系型数据库。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。",
+      "version": "8.0.46",
+      "author": "1Panel-dev / Arcane AppStore CN",
+      "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-8-0/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-8-0/.env.example",
+      "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-8-0/README.md",
+      "content_hash": "47f79aa2d3ceb6af056aa4f0c4b5379474e3af2c31e8cbb64ef0eef7b70ab71c",
+      "tags": [
+        "database"
+      ]
+    },
+    {
+      "id": "mysql-8-4",
+      "name": "MySQL 8.4.13",
+      "description": "开源关系型数据库。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。",
+      "version": "8.4.13",
+      "author": "1Panel-dev / Arcane AppStore CN",
+      "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-8-4/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-8-4/.env.example",
+      "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-8-4/README.md",
+      "content_hash": "0ab44ecf4f3dcda5a435a457a92be4cab34cd1598ea3331ccaf9f1353d7aed00",
+      "tags": [
+        "database"
+      ]
+    },
+    {
+      "id": "redis-6-2",
+      "name": "Redis 6.2.24",
+      "description": "高性能的开源键值数据库。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。",
+      "version": "6.2.24",
+      "author": "1Panel-dev / Arcane AppStore CN",
+      "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redis-6-2/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redis-6-2/.env.example",
+      "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redis-6-2/README.md",
+      "content_hash": "90d6da9c4793fa5d6f7dbc4b37e052fd61d5e9f68d5976ef115c734c3396d9c8",
+      "tags": [
+        "database"
+      ]
+    },
+    {
+      "id": "redis-7-4",
+      "name": "Redis 7.4.12",
+      "description": "高性能的开源键值数据库。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。",
+      "version": "7.4.12",
+      "author": "1Panel-dev / Arcane AppStore CN",
+      "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redis-7-4/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redis-7-4/.env.example",
+      "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redis-7-4/README.md",
+      "content_hash": "59a5f77a7fc8c6cb7d56249001200b8ee142b440373e8f2c4915b1955c24ecce",
+      "tags": [
+        "database"
+      ]
+    },
+    {
+      "id": "redis-8-12",
+      "name": "Redis 8.12.2",
+      "description": "高性能的开源键值数据库。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。",
+      "version": "8.12.2",
+      "author": "1Panel-dev / Arcane AppStore CN",
+      "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redis-8-12/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redis-8-12/.env.example",
+      "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redis-8-12/README.md",
+      "content_hash": "4565d3abc225331265fbdd4845967fe452d4b78b8d13b8d41b6655cf2a8d47ab",
+      "tags": [
+        "database"
+      ]
+    },
+    {
+      "id": "redpanda-console",
+      "name": "Redpanda Console 3.15.0",
+      "description": "Kafka Web 管理工具。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。",
+      "version": "3.15.0",
+      "author": "1Panel-dev / Arcane AppStore CN",
+      "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redpanda-console/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redpanda-console/.env.example",
+      "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redpanda-console/README.md",
+      "content_hash": "1f6e4f7d2b4b579240004d76d14fcd013e73b9db11334bc729900fd64ac42049",
+      "tags": [
+        "devtool"
+      ]
+    },
+    {
+      "id": "screego",
+      "name": "screego 1.12.6",
+      "description": "开源屏幕共享工具。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。",
+      "version": "1.12.6",
+      "author": "1Panel-dev / Arcane AppStore CN",
+      "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/screego/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/screego/.env.example",
+      "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/screego/README.md",
+      "content_hash": "d1b8e6c623c0cca14c04f1307e4ca93fb1abb5d6d2940432f6e367334f5501d1",
+      "tags": [
+        "tool"
+      ]
+    },
+    {
+      "id": "sentinel-dashboard",
+      "name": "Sentinel Dashboard 1.8.10",
+      "description": "流量控制、熔断降级规则统一配置和管理的入口。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。",
+      "version": "1.8.10",
+      "author": "1Panel-dev / Arcane AppStore CN",
+      "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/sentinel-dashboard/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/sentinel-dashboard/.env.example",
+      "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/sentinel-dashboard/README.md",
+      "content_hash": "3bbb2956ce00a9f7f455642778b3682ad74de23d01d3f9339bd7868f62b28b0a",
+      "tags": [
+        "middleware"
+      ]
+    },
+    {
+      "id": "web-check",
+      "name": "Web-Check 2.4.10",
+      "description": "用于分析任何网站的多合一 OSINT 工具。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。",
+      "version": "2.4.10",
+      "author": "1Panel-dev / Arcane AppStore CN",
+      "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/web-check/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/web-check/.env.example",
+      "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/web-check/README.md",
+      "content_hash": "1256bd6de4263f5b39782ae6876d3a0d10b3ed777b66d520af68bf69356bdd56",
+      "tags": [
+        "tool"
+      ]
+    },
+    {
+      "id": "wechatmarkdowneditor",
+      "name": "WeChat Markdown Editor 2.1.0",
+      "description": "一款高度简洁的微信 Markdown 编辑器。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。",
+      "version": "2.1.0",
+      "author": "1Panel-dev / Arcane AppStore CN",
+      "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/wechatmarkdowneditor/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/wechatmarkdowneditor/.env.example",
+      "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/wechatmarkdowneditor/README.md",
+      "content_hash": "fd3da6c844a4929772ddce7ffd5667bfe596c463b9f6203c0a75e8c26802e3c0",
+      "tags": [
+        "tool"
+      ]
+    },
+    {
+      "id": "yesplaymusic",
+      "name": "YesPlayMusic 0.4.9",
+      "description": "高颜值的第三方网易云播放器。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。",
+      "version": "0.4.9",
+      "author": "1Panel-dev / Arcane AppStore CN",
+      "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/yesplaymusic/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/yesplaymusic/.env.example",
+      "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/yesplaymusic/README.md",
+      "content_hash": "9c2e3f39984ecbd65adfb9ebd74cc2492581405ea97c6f9598cae368a8f0c95e",
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "zabbix-agent",
+      "name": "Zabbix Agent 7.4.5",
+      "description": "面向 IT 和 OT 的通用开源可观测性解决方案。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。",
+      "version": "7.4.5",
+      "author": "1Panel-dev / Arcane AppStore CN",
+      "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/zabbix-agent/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/zabbix-agent/.env.example",
+      "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/zabbix-agent/README.md",
+      "content_hash": "32ff85695896385b32fe53e61ec58ad9da9ca98383213e23db48bde220a7aa33",
+      "tags": [
+        "tool"
+      ]
+    }
+  ]
+}

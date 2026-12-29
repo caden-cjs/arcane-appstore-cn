@@ -1,0 +1,8 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/yesplaymusic/0.4.9
+services:
+  yesplaymusic:
+    image: fogforest/yesplaymusic:0.4.9
+    restart: always
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_HTTP}:80
+    labels: {}
