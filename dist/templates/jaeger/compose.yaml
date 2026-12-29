@@ -6,3 +6,4 @@ services:
     ports:
     - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_HTTP}:16686
     labels: {}
+volumes: {}

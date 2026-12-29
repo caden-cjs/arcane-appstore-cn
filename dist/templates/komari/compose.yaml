@@ -1,0 +1,13 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/komari/1.7.0
+services:
+  dashboard:
+    image: ghcr.io/komari-monitor/komari:1.7.0
+    restart: always
+    user: 0:0
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_HTTP}:25774
+    volumes:
+    - local_3a6eb0790f39:/app/data
+    labels: {}
+volumes:
+  local_3a6eb0790f39: {}

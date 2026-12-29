@@ -1,0 +1,14 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/mariadb/11.8.10
+services:
+  mariadb:
+    image: mariadb:11.8.10
+    restart: unless-stopped
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${APP_PORT:-3306}:3306
+    volumes:
+    - data:/var/lib/mysql
+    environment:
+      MARIADB_ROOT_PASSWORD: ${MARIADB_ROOT_PASSWORD:?Set MARIADB_ROOT_PASSWORD before
+        deployment}
+volumes:
+  data: {}

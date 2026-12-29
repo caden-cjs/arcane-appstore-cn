@@ -1,0 +1,12 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/docker-registry/3.1.5
+services:
+  docker-registry:
+    image: registry:3.1.5
+    restart: always
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_HTTP}:5000
+    volumes:
+    - local_3a6eb0790f39:/var/lib/registry
+    labels: {}
+volumes:
+  local_3a6eb0790f39: {}

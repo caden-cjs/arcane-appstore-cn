@@ -1,0 +1,14 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/n8n/2.49.9
+services:
+  n8n:
+    image: n8nio/n8n:2.49.9
+    restart: unless-stopped
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${APP_PORT:-5678}:5678
+    volumes:
+    - data:/home/node/.n8n
+    environment:
+      N8N_ENCRYPTION_KEY: ${N8N_ENCRYPTION_KEY:?Set N8N_ENCRYPTION_KEY before deployment}
+      GENERIC_TIMEZONE: ${TZ:-Asia/Shanghai}
+volumes:
+  data: {}

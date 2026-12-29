@@ -10,3 +10,4 @@ services:
     - ZBX_SERVER_HOST=${ZABBIX_SERVER}
     - ZBX_SERVER_PORT=${ZABBIX_SERVER_PORT}
     labels: {}
+volumes: {}

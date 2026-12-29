@@ -1,0 +1,18 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/nextcloud/35.0.4
+services:
+  nextcloud:
+    image: linuxserver/nextcloud:35.0.4
+    restart: always
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_HTTPS}:443
+    volumes:
+    - local_224db9f6348f:/config
+    - local_9e175386d2cc:/data
+    environment:
+    - PUID=1000
+    - PGID=1000
+    - TZ=${TIME_ZONE}
+    labels: {}
+volumes:
+  local_224db9f6348f: {}
+  local_9e175386d2cc: {}

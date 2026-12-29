@@ -1,0 +1,15 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/convertx/0.20.0
+services:
+  convertx:
+    image: c4illin/convertx:v0.20.0
+    restart: unless-stopped
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_HTTP}:3000
+    environment:
+    - HTTP_ALLOWED=true
+    - ACCOUNT_REGISTRATION=true
+    volumes:
+    - local_3a6eb0790f39:/app/data
+    labels: {}
+volumes:
+  local_3a6eb0790f39: {}

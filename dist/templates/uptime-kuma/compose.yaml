@@ -1,0 +1,12 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/uptime-kuma/2.5.13
+services:
+  uptime-kuma:
+    image: louislam/uptime-kuma:2.5.13
+    restart: always
+    volumes:
+    - local_3a6eb0790f39:/app/data
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_HTTP}:3001
+    labels: {}
+volumes:
+  local_3a6eb0790f39: {}

@@ -1,0 +1,15 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/node-red/5.0.12
+services:
+  node-red:
+    image: nodered/node-red:5.0.12
+    restart: always
+    user: root
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_HTTP}:1880
+    environment:
+    - TZ=Asia/Shanghai
+    volumes:
+    - local_3a6eb0790f39:/data
+    labels: {}
+volumes:
+  local_3a6eb0790f39: {}

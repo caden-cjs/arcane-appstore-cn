@@ -1,0 +1,16 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/qdrant/1.21.0
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.21.0
+    restart: unless-stopped
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${APP_PORT:-6333}:6333
+    - ${BIND_IP:-127.0.0.1}:${GRPC_PORT:-6334}:6334
+    volumes:
+    - data:/qdrant/storage
+    - snapshots:/qdrant/snapshots
+    environment:
+      QDRANT__SERVICE__API_KEY: ${QDRANT_API_KEY:?Set QDRANT_API_KEY before deployment}
+volumes:
+  data: {}
+  snapshots: {}

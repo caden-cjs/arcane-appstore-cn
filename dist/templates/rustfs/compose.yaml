@@ -1,0 +1,16 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/rustfs/1.1.0
+services:
+  rustfs:
+    image: rustfs/rustfs:1.1.0
+    restart: unless-stopped
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${APP_PORT:-9000}:9000
+    - ${BIND_IP:-127.0.0.1}:${CONSOLE_PORT:-9001}:9001
+    volumes:
+    - data:/data
+    environment:
+      RUSTFS_ACCESS_KEY: ${RUSTFS_ACCESS_KEY:?Set RUSTFS_ACCESS_KEY before deployment}
+      RUSTFS_SECRET_KEY: ${RUSTFS_SECRET_KEY:?Set RUSTFS_SECRET_KEY before deployment}
+      RUSTFS_CONSOLE_ENABLE: 'true'
+volumes:
+  data: {}

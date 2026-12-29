@@ -1,0 +1,27 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/adguardhome/1.0.3
+services:
+  adguardhome:
+    restart: always
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_DNS}:53/tcp
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_DNS}:53/udp
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_DHCP_1}:67/udp
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_DHCP_2}:68/udp
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_HTTP_1}:80/tcp
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_DOH}:443/tcp
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_DOH}:443/udp
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_HTTP}:3000/tcp
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_DOT}:853/tcp
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_QUIC_1}:784/udp
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_DOT}:853/udp
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_QUIC_2}:8853/udp
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_DNS_CRYPT}:5443/tcp
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_DNS_CRYPT}:5443/udp
+    volumes:
+    - local_01b9bb7d6502:/opt/adguardhome/work
+    - local_9fff6a366d60:/opt/adguardhome/conf
+    image: adguard/adguardhome:v1.0.3
+    labels: {}
+volumes:
+  local_01b9bb7d6502: {}
+  local_9fff6a366d60: {}

@@ -1,0 +1,16 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/sun-panel/2.0.2
+services:
+  sun-panel:
+    image: hslr/sun-panel:2.0.2
+    restart: always
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_HTTP}:3002
+    volumes:
+    - local_9fff6a366d60:/app/conf
+    - local_fc3f14208279:/app/uploads
+    - local_272e3d379ec2:/app/database
+    labels: {}
+volumes:
+  local_9fff6a366d60: {}
+  local_fc3f14208279: {}
+  local_272e3d379ec2: {}

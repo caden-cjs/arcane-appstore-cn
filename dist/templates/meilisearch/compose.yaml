@@ -1,0 +1,15 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/meilisearch/1.60.2
+services:
+  meilisearch:
+    image: getmeili/meilisearch:v1.60.2
+    restart: unless-stopped
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${APP_PORT:-7700}:7700
+    volumes:
+    - data:/meili_data
+    environment:
+      MEILI_MASTER_KEY: ${MEILI_MASTER_KEY:?Set MEILI_MASTER_KEY before deployment}
+      MEILI_ENV: production
+      MEILI_NO_ANALYTICS: 'true'
+volumes:
+  data: {}

@@ -1,0 +1,14 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/domain-admin/1.6.80
+services:
+  domain-admin:
+    restart: always
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_HTTP}:8000
+    volumes:
+    - local_272e3d379ec2:/app/database
+    - local_b3e71f974170:/app/logs
+    image: mouday/domain-admin:v1.6.80
+    labels: {}
+volumes:
+  local_272e3d379ec2: {}
+  local_b3e71f974170: {}

@@ -1,0 +1,14 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/koishi/1.16.0
+services:
+  koishi:
+    image: koishijs/koishi:v1.16.0
+    restart: always
+    environment:
+    - TZ=${TIME_ZONE}
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_HTTP}:5140
+    volumes:
+    - local_3a6eb0790f39:/koishi
+    labels: {}
+volumes:
+  local_3a6eb0790f39: {}

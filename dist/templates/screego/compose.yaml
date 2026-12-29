@@ -12,3 +12,4 @@ services:
       SCREEGO_EXTERNAL_IP: ${SCREEGO_EXTERNAL_IP}
       SCREEGO_TURN_PORT_RANGE: 50000:50200
     labels: {}
+volumes: {}

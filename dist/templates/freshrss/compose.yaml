@@ -1,0 +1,16 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/freshrss/1.31.1
+services:
+  freshrss:
+    image: linuxserver/freshrss:1.31.1
+    restart: always
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_HTTP}:80
+    volumes:
+    - local_3a6eb0790f39:/config
+    environment:
+    - PUID=1000
+    - PGID=1000
+    - TZ=${TIME_ZONE}
+    labels: {}
+volumes:
+  local_3a6eb0790f39: {}

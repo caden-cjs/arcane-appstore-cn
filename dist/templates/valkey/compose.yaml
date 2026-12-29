@@ -1,0 +1,17 @@
+# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/valkey/9.0.9
+services:
+  valkey:
+    image: valkey/valkey:9.0.9
+    restart: unless-stopped
+    ports:
+    - ${BIND_IP:-127.0.0.1}:${APP_PORT:-6379}:6379
+    volumes:
+    - data:/data
+    command:
+    - valkey-server
+    - --appendonly
+    - 'yes'
+    - --requirepass
+    - ${VALKEY_PASSWORD:?Set VALKEY_PASSWORD before deployment}
+volumes:
+  data: {}
