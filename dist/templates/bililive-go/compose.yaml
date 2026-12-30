@@ -1,4 +1,4 @@
-# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/bililive-go/0.8.4
+# Adapted from https://github.com/1Panel-dev/appstore/tree/e396cd0af6b505dd19048a69eda869173e679c6f/apps/bililive-go/0.8.4
 services:
   bililive-go:
     image: chigusa/bililive-go:v0.8.4

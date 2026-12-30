@@ -1,4 +1,4 @@
-# Adapted from https://github.com/1Panel-dev/appstore/tree/725ec70a07be507f90ff36ea4365462aa560103c/apps/kirara-agent/3.2.0
+# Adapted from https://github.com/1Panel-dev/appstore/tree/e396cd0af6b505dd19048a69eda869173e679c6f/apps/kirara-agent/3.2.0
 services:
   kirara-agent:
     image: lss233/kirara-agent-framework:v3.2.0

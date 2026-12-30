@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/1Panel-dev/appstore",
-  "revision": "725ec70a07be507f90ff36ea4365462aa560103c",
+  "revision": "e396cd0af6b505dd19048a69eda869173e679c6f",
   "published": 58,
   "skipped": [
     {
@@ -121,7 +121,7 @@
     },
     {
       "app": "cliproxyapi",
-      "version": "8.1.39",
+      "version": "8.1.40",
       "reason": "requires lifecycle script review"
     },
     {
@@ -165,7 +165,7 @@
     },
     {
       "app": "dashy",
-      "version": "4.10.10",
+      "version": "4.10.11",
       "reason": "requires lifecycle script review"
     },
     {
@@ -254,7 +254,7 @@
     },
     {
       "app": "esphome",
-      "version": "2026.12.2",
+      "version": "2026.12.3",
       "reason": "unsupported service options"
     },
     {
@@ -311,7 +311,7 @@
     },
     {
       "app": "ghost",
-      "version": "6.85.1",
+      "version": "6.85.2",
       "reason": "credential-bearing environment requires review"
     },
     {
@@ -358,12 +358,12 @@
     },
     {
       "app": "hermes-agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "reason": "requires lifecycle script review"
     },
     {
       "app": "home-assistant",
-      "version": "2026.12.3",
+      "version": "2026.12.4",
       "reason": "unsupported service options"
     },
     {
@@ -614,7 +614,7 @@
     },
     {
       "app": "nexus",
-      "version": "3.99.2",
+      "version": "3.99.3",
       "reason": "requires lifecycle script review"
     },
     {
@@ -629,7 +629,7 @@
     },
     {
       "app": "nocobase",
-      "version": "2.2.66",
+      "version": "2.2.67",
       "reason": "credential-bearing environment requires review"
     },
     {
@@ -649,7 +649,7 @@
     },
     {
       "app": "nodebb",
-      "version": "4.17.3",
+      "version": "4.17.4",
       "reason": "requires lifecycle script review"
     },
     {
@@ -664,7 +664,7 @@
     },
     {
       "app": "ntfy",
-      "version": "2.39.0",
+      "version": "2.40.0",
       "reason": "bind mount or anonymous volume requires review"
     },
     {
@@ -711,7 +711,7 @@
     },
     {
       "app": "openclaw",
-      "version": "2026.12.21",
+      "version": "2026.12.22",
       "reason": "requires lifecycle script review"
     },
     {
@@ -748,12 +748,17 @@
     },
     {
       "app": "palworld",
-      "version": "2.8.3",
+      "version": "2.8.4",
       "reason": "credential-bearing environment requires review"
     },
     {
       "app": "palworld-server-tool",
       "version": "0.12.2",
+      "reason": "requires lifecycle script review"
+    },
+    {
+      "app": "paseo",
+      "version": "0.23.0",
       "reason": "requires lifecycle script review"
     },
     {
@@ -997,7 +1002,7 @@
     },
     {
       "app": "verdaccio",
-      "version": "7.2.0",
+      "version": "7.2.1",
       "reason": "requires lifecycle script review"
     },
     {
