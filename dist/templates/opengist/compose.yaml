@@ -1,4 +1,4 @@
-# Adapted from https://github.com/1Panel-dev/appstore/tree/e396cd0af6b505dd19048a69eda869173e679c6f/apps/opengist/1.16.0
+# Adapted from https://github.com/1Panel-dev/appstore/tree/8bab0bba2cca983e53378523a898b4b8249652f1/apps/opengist/1.16.0
 services:
   opengist:
     image: ghcr.io/thomiceli/opengist:1.16.0

@@ -1,4 +1,4 @@
-# Adapted from https://github.com/1Panel-dev/appstore/tree/e396cd0af6b505dd19048a69eda869173e679c6f/apps/jaeger/1.76.0
+# Adapted from https://github.com/1Panel-dev/appstore/tree/8bab0bba2cca983e53378523a898b4b8249652f1/apps/jaeger/1.76.0
 services:
   jaeger:
     image: jaegertracing/all-in-one:1.76.0

@@ -1,7 +1,7 @@
-# Adapted from https://github.com/1Panel-dev/appstore/tree/e396cd0af6b505dd19048a69eda869173e679c6f/apps/searxng/2026.12.26
+# Adapted from https://github.com/1Panel-dev/appstore/tree/8bab0bba2cca983e53378523a898b4b8249652f1/apps/searxng/2026.12.29
 services:
   searxng:
-    image: ghcr.io/searxng/searxng:2026.12.26-34c191342
+    image: ghcr.io/searxng/searxng:2026.12.29-66aa12c6f
     restart: always
     ports:
     - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_HTTP}:8080

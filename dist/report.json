@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/1Panel-dev/appstore",
-  "revision": "e396cd0af6b505dd19048a69eda869173e679c6f",
+  "revision": "8bab0bba2cca983e53378523a898b4b8249652f1",
   "published": 58,
   "skipped": [
     {
@@ -58,7 +58,7 @@
     },
     {
       "app": "beszel",
-      "version": "0.21.2",
+      "version": "0.22.0",
       "reason": "bind mount or anonymous volume requires review"
     },
     {
@@ -121,7 +121,7 @@
     },
     {
       "app": "cliproxyapi",
-      "version": "8.1.40",
+      "version": "8.1.41",
       "reason": "requires lifecycle script review"
     },
     {
@@ -165,7 +165,7 @@
     },
     {
       "app": "dashy",
-      "version": "4.10.11",
+      "version": "4.10.17",
       "reason": "requires lifecycle script review"
     },
     {
@@ -180,12 +180,12 @@
     },
     {
       "app": "dbx",
-      "version": "0.6.85",
+      "version": "0.6.86",
       "reason": "overlapping bind directories require review"
     },
     {
       "app": "ddns-go",
-      "version": "6.18.5",
+      "version": "7.0.2",
       "reason": "unsupported service options"
     },
     {
@@ -348,7 +348,7 @@
     },
     {
       "app": "halo",
-      "version": "2.28.1",
+      "version": "2.28.2",
       "reason": "bind mount or anonymous volume requires review"
     },
     {
@@ -501,7 +501,7 @@
     },
     {
       "app": "magpie",
-      "version": "0.1.7905",
+      "version": "0.1.8045",
       "reason": "requires lifecycle script review"
     },
     {
@@ -539,7 +539,7 @@
     },
     {
       "app": "metabase",
-      "version": "0.66.3",
+      "version": "0.66.4",
       "reason": "bind mount or anonymous volume requires review"
     },
     {
@@ -580,7 +580,7 @@
     },
     {
       "app": "nacos",
-      "version": "3.3.1",
+      "version": "3.3.2",
       "reason": "requires lifecycle script review"
     },
     {
@@ -599,7 +599,7 @@
     },
     {
       "app": "netdata",
-      "version": "2.13.1",
+      "version": "2.13.2",
       "reason": "unsupported service options"
     },
     {
@@ -619,7 +619,7 @@
     },
     {
       "app": "nezha",
-      "version": "2.15.0",
+      "version": "2.15.1",
       "reason": "seeded directory requires review"
     },
     {
@@ -711,7 +711,7 @@
     },
     {
       "app": "openclaw",
-      "version": "2026.12.22",
+      "version": "2026.12.23",
       "reason": "requires lifecycle script review"
     },
     {
@@ -758,7 +758,7 @@
     },
     {
       "app": "paseo",
-      "version": "0.23.0",
+      "version": "0.23.2",
       "reason": "requires lifecycle script review"
     },
     {
@@ -872,12 +872,12 @@
     },
     {
       "app": "sglang",
-      "version": "0.5.23",
+      "version": "1.0.1",
       "reason": "unsupported service options"
     },
     {
       "app": "showdoc",
-      "version": "3.9.13",
+      "version": "3.9.14",
       "reason": "unsupported service options"
     },
     {
@@ -900,7 +900,7 @@
     },
     {
       "app": "sqlbot",
-      "version": "1.10.4",
+      "version": "1.10.5",
       "reason": "bind mount or anonymous volume requires review"
     },
     {
@@ -975,7 +975,7 @@
     },
     {
       "app": "twenty",
-      "version": "2.75.3",
+      "version": "2.76.0",
       "reason": "bind mount or anonymous volume requires review"
     },
     {
@@ -1025,7 +1025,7 @@
     },
     {
       "app": "watchtower",
-      "version": "1.26.0",
+      "version": "1.27.0",
       "reason": "bind mount or anonymous volume requires review"
     },
     {
@@ -1035,7 +1035,7 @@
     },
     {
       "app": "wikijs",
-      "version": "3.13.0",
+      "version": "3.14.0",
       "reason": "unresolved variable: PANEL_DB_PORT"
     },
     {
