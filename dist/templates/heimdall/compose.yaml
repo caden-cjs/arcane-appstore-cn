@@ -1,4 +1,4 @@
-# Adapted from https://github.com/1Panel-dev/appstore/tree/8bab0bba2cca983e53378523a898b4b8249652f1/apps/heimdall/2.8.9
+# Adapted from https://github.com/1Panel-dev/appstore/tree/a512f758495f113775f465d14b326a1c931e4b6b/apps/heimdall/2.8.10
 services:
   heimdall:
     restart: always
@@ -11,7 +11,7 @@ services:
     - PUID=1000
     - PGID=1000
     - TZ=${TIME_ZONE}
-    image: linuxserver/heimdall:2.8.9
+    image: linuxserver/heimdall:2.8.10
     labels: {}
 volumes:
   local_3a6eb0790f39: {}

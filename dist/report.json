@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/1Panel-dev/appstore",
-  "revision": "8bab0bba2cca983e53378523a898b4b8249652f1",
+  "revision": "a512f758495f113775f465d14b326a1c931e4b6b",
   "published": 58,
   "skipped": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "app": "ai-gateway",
-      "version": "1.8.3",
+      "version": "1.9.0",
       "reason": "bind mount or anonymous volume requires review"
     },
     {
@@ -39,7 +39,7 @@
     },
     {
       "app": "arcadia",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "reason": "unsupported service options"
     },
     {
@@ -208,7 +208,7 @@
     },
     {
       "app": "docmost",
-      "version": "0.98.2",
+      "version": "0.99.0",
       "reason": "requires lifecycle script review"
     },
     {
@@ -501,12 +501,12 @@
     },
     {
       "app": "magpie",
-      "version": "0.1.8045",
+      "version": "0.1.8105",
       "reason": "requires lifecycle script review"
     },
     {
       "app": "mailserver",
-      "version": "18.1.2",
+      "version": "18.1.3",
       "reason": "requires lifecycle script review"
     },
     {
@@ -664,7 +664,7 @@
     },
     {
       "app": "ntfy",
-      "version": "2.40.0",
+      "version": "2.41.0",
       "reason": "bind mount or anonymous volume requires review"
     },
     {
@@ -975,7 +975,7 @@
     },
     {
       "app": "twenty",
-      "version": "2.76.0",
+      "version": "2.77.0",
       "reason": "bind mount or anonymous volume requires review"
     },
     {
@@ -1058,7 +1058,7 @@
     },
     {
       "app": "xinference",
-      "version": "5.1.0",
+      "version": "5.2.0",
       "reason": "bind mount or anonymous volume requires review"
     },
     {

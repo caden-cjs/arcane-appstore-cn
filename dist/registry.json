@@ -15,7 +15,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/adguardhome/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/adguardhome/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/adguardhome/README.md",
-      "content_hash": "2ec119679c6728bc1235244dc5aac9fca5221acd9e266baafef9abf4c6eea693",
+      "content_hash": "9cf203e50a443d973a3e215d89062a5d1d74a87e86793896f8f981eed52292f6",
       "tags": [
         "security"
       ]
@@ -29,7 +29,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/answer/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/answer/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/answer/README.md",
-      "content_hash": "301a464e75f4df4b64c498287f33812d136fb3a1fe707546287d2a398b969f16",
+      "content_hash": "52e9bf81d59fff95950cdb99816d1aef845768e79062aefb34cc9b9914c5e496",
       "tags": [
         "website"
       ]
@@ -43,7 +43,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/astrbot/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/astrbot/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/astrbot/README.md",
-      "content_hash": "8be09689f2df41893461ef8d91790aed3cb9078c2a88de417b65f05dfcb67031",
+      "content_hash": "b654d6591e0d043f1901e5ce047634cbb81945a48f62a200b8ff7818ac53a3c1",
       "tags": [
         "ai"
       ]
@@ -57,7 +57,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/bililive-go/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/bililive-go/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/bililive-go/README.md",
-      "content_hash": "5826b81d11ea49b3335bf2549be96c0ec2c5e438cfa05eaa3f220f734155e5ab",
+      "content_hash": "365676dbe9733497f06c30f9a209dff94f217c432668251edc567bf176c40b4c",
       "tags": [
         "tool"
       ]
@@ -71,7 +71,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/bytebase/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/bytebase/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/bytebase/README.md",
-      "content_hash": "bacb3a3c1004f6c15427bd7a798f5ea728d41c6b17329939c60f43473e242759",
+      "content_hash": "1795f49516412f523a572f49f1a82e4927daf762feed64aad395736993cf4f50",
       "tags": [
         "devops"
       ]
@@ -85,7 +85,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/changedetectionio/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/changedetectionio/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/changedetectionio/README.md",
-      "content_hash": "873ab3a875925fd93376782658dce1f0dff1332d9c06b5ffa8ce8906410b3f6a",
+      "content_hash": "34973d820996fc6c8d506873967f954ccf9bcf2d886e9ce0017ad2c0cc620e79",
       "tags": [
         "tool"
       ]
@@ -99,7 +99,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/clawswarm/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/clawswarm/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/clawswarm/README.md",
-      "content_hash": "0a0a959ebb82ecf441bc92363282cf8755f67c001c78ea7eb401421057d644ca",
+      "content_hash": "9ce12a969acdfadf9d57e19c316a6266f76fa222933b87647578c7c8a1ce42de",
       "tags": [
         "ai"
       ]
@@ -113,7 +113,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/cloudbeaver/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/cloudbeaver/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/cloudbeaver/README.md",
-      "content_hash": "ffc1736fd9b4ede4834f2a5a514911a50f2e92719cb2e5caf5bb1f7b78441ac6",
+      "content_hash": "bfefae21ea37fb71e49b9a6d22a73bef4e0bb4cd52342d1f7478af97e6acd6de",
       "tags": [
         "devtool"
       ]
@@ -127,7 +127,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/convertx/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/convertx/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/convertx/README.md",
-      "content_hash": "3f2c0440f820f0b10e3f54c592136f9c38e4080dde086310a71e3a596bc3cf3b",
+      "content_hash": "ff1fe16726d17d698af165c8fa74877db9dd916299cadc064721bcd65190032a",
       "tags": [
         "tool"
       ]
@@ -141,7 +141,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/cyberchef/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/cyberchef/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/cyberchef/README.md",
-      "content_hash": "18ca02b56905d87b1e48c22b21e99f3be277e84c8f5f2463670fd1d3406f46a0",
+      "content_hash": "30b3013463c6c2f60efe2e130494faf87971c38ea332b82d61bcdc176b349794",
       "tags": [
         "tool"
       ]
@@ -155,7 +155,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/docker-registry/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/docker-registry/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/docker-registry/README.md",
-      "content_hash": "08d86732e9dc92faf4cdcffa5de9b9b46af57c2cf2dcad09c0e607ac60f49e49",
+      "content_hash": "2e7a4e285e55762cc5b6623774cd54ddb453b6c4cf6780c63d6b8e21d5963c0e",
       "tags": [
         "devops"
       ]
@@ -169,7 +169,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/domain-admin/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/domain-admin/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/domain-admin/README.md",
-      "content_hash": "fcb0aa178b0893bbc9b630576f5141c3a218dc9da34668bc3f519c84fef4ecc5",
+      "content_hash": "22e31d5985cde3cac9bece946d70635e98133dd3919d120559a5fd0941a2ca86",
       "tags": [
         "tool"
       ]
@@ -183,7 +183,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/drawio/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/drawio/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/drawio/README.md",
-      "content_hash": "9266a2ea5b5d51423ded0de70aa6499159253c65aa597bb4790efc815990f356",
+      "content_hash": "a4caaaaeebf1731b46952bb4c7e0b399f4eb05e98f2542867984c02e3cd5c162",
       "tags": [
         "tool"
       ]
@@ -197,7 +197,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/filecodebox/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/filecodebox/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/filecodebox/README.md",
-      "content_hash": "404930fbdc2191f8cf559c68f97572ad7f087beece2b005508fe45bdc51b4a8e",
+      "content_hash": "e7c1c3023b41912ff50527382aa530d9d92a3d92eddcd55b40cbb3ad48ab060e",
       "tags": [
         "storage",
         "tool"
@@ -212,7 +212,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/freshrss/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/freshrss/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/freshrss/README.md",
-      "content_hash": "d74747b4a7d3a6d443ca744e77c03d578e24fd328f1f219cab0162321ef45e10",
+      "content_hash": "9c28d8c3a76ccfbd11be13164bf10af24a670ff193a6856ffa1d90c2df12883a",
       "tags": [
         "tool"
       ]
@@ -226,21 +226,21 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/grafana/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/grafana/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/grafana/README.md",
-      "content_hash": "7b729d5cb3c99ae12d3f1eae33b95d6ae7cfad1d7e60554ad8c4c00db0e9b6e1",
+      "content_hash": "6954738e922cc3de7c5e302b235b5cf6155eae9bc92361cb511551da103ae2d4",
       "tags": [
         "tool"
       ]
     },
     {
       "id": "heimdall",
-      "name": "Heimdall 2.8.9",
+      "name": "Heimdall 2.8.10",
       "description": "应用程序仪表板和启动器。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。",
-      "version": "2.8.9",
+      "version": "2.8.10",
       "author": "1Panel-dev / Arcane AppStore CN",
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/heimdall/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/heimdall/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/heimdall/README.md",
-      "content_hash": "8c7cbac85ed6d0fc1b1172d7242e5b210b5745fb289d25c250dadbeba1291430",
+      "content_hash": "398f58c1f0ba8aea8b67b23c9c942e272df08569d2f8473fe60bbc5c3dfa706f",
       "tags": [
         "tool"
       ]
@@ -254,7 +254,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/jaeger/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/jaeger/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/jaeger/README.md",
-      "content_hash": "132744b19e256a32a4d4e5794955390a5f7be9c43733275b1bcdc493a366caf9",
+      "content_hash": "fc862c8c1515714a17fb1b50f1537c558e5a4faacfedf25ec6fd5189185f245d",
       "tags": [
         "middleware"
       ]
@@ -268,7 +268,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/kafka-apache/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/kafka-apache/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/kafka-apache/README.md",
-      "content_hash": "69fb6838df3df7187de0f252546b94b29cb23617d3f15f4b213e4f59f0dfdce6",
+      "content_hash": "40d2484e0b4fe2c8d94785cba0003d0fb6a5ab8187641904c564665e2dc0a9d9",
       "tags": [
         "middleware"
       ]
@@ -282,7 +282,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/kirara-agent/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/kirara-agent/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/kirara-agent/README.md",
-      "content_hash": "6566d94c77b387f38e8f71ecdeb41d7c404d42b8ec289edfb36424968bacfd37",
+      "content_hash": "54cbf81c7f54652066280845913586027c02e87e9cbe81474c2468c2ccd74c74",
       "tags": [
         "ai"
       ]
@@ -296,7 +296,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/kkfileview/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/kkfileview/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/kkfileview/README.md",
-      "content_hash": "0342f10eed3e6a707edc84320bbebba14b60e57a45a83ddce194cfed41da7c8a",
+      "content_hash": "9c768459f12d5eb858d7c6f2730c33a818265151ec59ba06bf3c43a784cd84c8",
       "tags": [
         "tool"
       ]
@@ -310,7 +310,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/koishi/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/koishi/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/koishi/README.md",
-      "content_hash": "b514801130d7a934996a0074775afaf2c69f718cdc34e044af7ab5f70ef609d1",
+      "content_hash": "6d14bc1b27584f852a4bcc101619b688b45f28efb2a16d540e152b4c4d54747e",
       "tags": [
         "tool"
       ]
@@ -324,7 +324,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/komari/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/komari/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/komari/README.md",
-      "content_hash": "60a2fb7db25f96f7497fe0805c0826a4fc783a8a1191fc5aca48e9f7b51d88dc",
+      "content_hash": "969cc8cc12ed8e01dc4f1d7f99396b7503efa391266fdcf0c7394f33b3901994",
       "tags": [
         "tool"
       ]
@@ -338,7 +338,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/komga/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/komga/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/komga/README.md",
-      "content_hash": "cf05827b2bf59f4bb8a45dfc141b43a88bdd72bc685059fba984ceccd365e898",
+      "content_hash": "4dfc5d7bdc410731f061f25549012e770290b626762576c673c7e92ce0b6ab5f",
       "tags": [
         "media"
       ]
@@ -352,7 +352,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/linux-command/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/linux-command/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/linux-command/README.md",
-      "content_hash": "b8dde1209460932cac6306ee8587b48800e2c3de202f9216d6c8141a194b2b86",
+      "content_hash": "a8f7a2adbf6cb5c4c2ec3f019af722351169a3b2ecf714493b77811f12d6c760",
       "tags": [
         "devtool"
       ]
@@ -366,7 +366,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mariadb/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mariadb/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mariadb/README.md",
-      "content_hash": "683081497aeff1548d01094f1fdf06658d1bda01d98048e57d019065917cec29",
+      "content_hash": "832d10cd1651cc71129a46250bc062ab3078cd96dfeaf3365eb6d95dd2fd239d",
       "tags": [
         "database"
       ]
@@ -380,7 +380,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/maxkb/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/maxkb/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/maxkb/README.md",
-      "content_hash": "9d5158d115bc078d0142538b9229dd9d5b03ae1de19aebba8baa9031fdaee4cb",
+      "content_hash": "3ed7acd6bac20db6c1fed38a0cf0ec7b7f2705079c95204073a52cd2c45c12b4",
       "tags": [
         "ai"
       ]
@@ -394,7 +394,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mblog/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mblog/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mblog/README.md",
-      "content_hash": "a56dadd333d80c3e58e46e609d5da0727b5a2458c4ec7279c54405c66a810d3f",
+      "content_hash": "3e16a05fd39c8c43ca4e9f1ee1902f1f94fd5eb77c33b3e9bf841be9e61e489f",
       "tags": [
         "website"
       ]
@@ -408,7 +408,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/meilisearch/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/meilisearch/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/meilisearch/README.md",
-      "content_hash": "383e907e105b709dfcce57ab15ffcd8dd3456134006878a90d60559008aa0dce",
+      "content_hash": "139f1a25079d4b936da159f5d691e6479281b54e3c15416caa642432f3a19d7c",
       "tags": [
         "tool"
       ]
@@ -422,7 +422,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mongodb/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mongodb/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mongodb/README.md",
-      "content_hash": "d0edc154a16fc8d33d84ba5211ba61fe9c0a7a9dac913baf385c42611b061bf8",
+      "content_hash": "64b2dc002e1e3fe72c73f074499944d2b08c8091f102ad193449449e4dd7d704",
       "tags": [
         "database"
       ]
@@ -436,7 +436,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-5-6/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-5-6/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-5-6/README.md",
-      "content_hash": "2fd18e0d56ca3ec8bd899c04d946c88c49c5ddeba74518697ac1ed1ab36d07f5",
+      "content_hash": "4f33e7419a2cb0533bf62ee8d076ed90f4929b468060f7a65775042c874186f6",
       "tags": [
         "database"
       ]
@@ -450,7 +450,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-5-7/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-5-7/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-5-7/README.md",
-      "content_hash": "de18045037f4f9bb0ef579d498c77ca14c6b566a9352e8e8ecbc9c08704da0c4",
+      "content_hash": "f15a32c8e289b5d6c9b43404ee79e5c6152a89ae7a1deb11388defd63ea45c9b",
       "tags": [
         "database"
       ]
@@ -464,7 +464,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-8-0/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-8-0/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-8-0/README.md",
-      "content_hash": "8d62da587ce0c3ceeb4de1a574c48650d7e1eae27afcde6a14900a39c6ec0901",
+      "content_hash": "3993d4154ad867213d5edb1ba3b8eb41f6681b1fc1485886948cab86838de98f",
       "tags": [
         "database"
       ]
@@ -478,7 +478,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-8-4/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-8-4/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/mysql-8-4/README.md",
-      "content_hash": "0774117fbae36f9d946f0b0907edc7dd07f4bdbea1579fb1eeec7562fff829e6",
+      "content_hash": "53e893b1393aac0e114f1c051b01edb6befb47ca4576184442ca981057befc9b",
       "tags": [
         "database"
       ]
@@ -492,7 +492,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/n8n/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/n8n/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/n8n/README.md",
-      "content_hash": "fae20517e3482b11db74f90680b6f59b59d2777de04ea8e30be9ff17010f2102",
+      "content_hash": "5e61da6162fce82ab2b1bb36412f0bbd4f1111a0345a9d2cd7c885cedda66d69",
       "tags": [
         "ai"
       ]
@@ -506,7 +506,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/neo4j/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/neo4j/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/neo4j/README.md",
-      "content_hash": "d8536ee330b058bd0e1bba6163c4891c467d57506d6b6e8a6cbd423cfd7ee366",
+      "content_hash": "1119fb459e3e06e8672d0dacec3ad7cfe10f06850f6e83e14a33b26a581b2b3c",
       "tags": [
         "database"
       ]
@@ -520,7 +520,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/nextcloud/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/nextcloud/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/nextcloud/README.md",
-      "content_hash": "a5404da7d26a8aeaac86d260590d3f8be078d46dd696fdd4f2f19279ea2c9ec0",
+      "content_hash": "8c7fbae010fbc20ad3942e5f5eab9936daadb23b806d45db96068c13ca2105d7",
       "tags": [
         "storage"
       ]
@@ -534,7 +534,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/node-red/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/node-red/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/node-red/README.md",
-      "content_hash": "6ec38ba1b9602695661a7c800f835651fd5efbf0b7a702a412c9cccd7ea8ddec",
+      "content_hash": "8ee1ed4910437bc8a7ff2f9b17ae248a8d24da4d4018a3b595638fee19b0d6a7",
       "tags": [
         "tool"
       ]
@@ -548,7 +548,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/opengist/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/opengist/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/opengist/README.md",
-      "content_hash": "9bd9b1096693efbdab6a6bd355c5b710efcb5e6a7de7ab71be1380b9cc62b789",
+      "content_hash": "e0665100dcec5c432fb5f90175bf645aa7d541467f38eb9bd71db317cf93703c",
       "tags": [
         "devops"
       ]
@@ -562,7 +562,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/qbittorrent/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/qbittorrent/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/qbittorrent/README.md",
-      "content_hash": "5f14eff6a1c3ebc2c2e609c1a3aab463c44fb63e56ac6151c5905920422a8949",
+      "content_hash": "1f339cfa2e4e686466fc573a3762fb72fb7fcc704c1d0ffbecd0c31083985888",
       "tags": [
         "tool"
       ]
@@ -576,7 +576,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/qdrant/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/qdrant/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/qdrant/README.md",
-      "content_hash": "523d9a912aa6e78509e528cbbb5a81bb4feb3fa7d62cd541126dfd92117b4336",
+      "content_hash": "24de87bd52c302f27d674c97ef77fc8ec0eed6d5b853aa1193824735157e093f",
       "tags": [
         "database"
       ]
@@ -590,7 +590,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redis-6-2/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redis-6-2/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redis-6-2/README.md",
-      "content_hash": "f76bd51af2317fe88b73a0f9096ab8212d68c997e210408a7a0c360aa9177f7b",
+      "content_hash": "c5fb7bab5ca3171a913a3555e66707e8131cba226bb443b9221e3a2bafe18af8",
       "tags": [
         "database"
       ]
@@ -604,7 +604,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redis-7-4/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redis-7-4/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redis-7-4/README.md",
-      "content_hash": "e42c2aca422713baf117933a4d0e28807d9d77fd6316908c448060fe624d090d",
+      "content_hash": "481aa17227f4740e30dc4cee2701857dd61d49e37efe955f8f26329c842923cd",
       "tags": [
         "database"
       ]
@@ -618,7 +618,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redis-8-12/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redis-8-12/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redis-8-12/README.md",
-      "content_hash": "a81143523b7c8dde48402e3ecbf7e4cfcb9a508eacc0f3e6e0cedca6a6bbd1e5",
+      "content_hash": "0fe2ef2aa81c17aa6a361b78957160007f86ad8a6161bbe45ea37dd5762eb2db",
       "tags": [
         "database"
       ]
@@ -632,7 +632,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redpanda-console/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redpanda-console/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/redpanda-console/README.md",
-      "content_hash": "f5d3e5fd45b7a34fc88f1a0776c478195b1e90e7e93a04d656339f5e16eeda11",
+      "content_hash": "62f2d265088ac9f790fedde5443991096584902eb76e230c3d63eb1ccc11eb2f",
       "tags": [
         "devtool"
       ]
@@ -646,7 +646,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/rustfs/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/rustfs/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/rustfs/README.md",
-      "content_hash": "bc50b5b9d3bcddc0c899180a328469c013982457e0245210ea9dd5e76fb40333",
+      "content_hash": "0b50364f6b6d8010a083fe755b40587c564795ee47dc3a2efe2a85888706c3cb",
       "tags": [
         "storage"
       ]
@@ -660,7 +660,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/screego/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/screego/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/screego/README.md",
-      "content_hash": "447e286d4a2f1c925d3801cd84189fc69e01ece30933d4a63490fbb42f77d043",
+      "content_hash": "fa678e6e9e3e5c91300c0ff2c05cef56dcd62adb4f947607720daada5fdc8b5d",
       "tags": [
         "tool"
       ]
@@ -674,7 +674,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/searxng/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/searxng/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/searxng/README.md",
-      "content_hash": "b9940dda5f2680bc1e3f460f2f4a0ac590b61d72612547488b83301cde85ddbe",
+      "content_hash": "2b9bec04e5967086a8386b733c94716b850e9632762ca5cf81aece87440e90e1",
       "tags": [
         "middleware"
       ]
@@ -688,7 +688,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/sentinel-dashboard/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/sentinel-dashboard/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/sentinel-dashboard/README.md",
-      "content_hash": "ce0ee926abb62ab98499ed7340f0a76d8b5ed84faad0a221696e4c7108e03617",
+      "content_hash": "eb17fbb13e877fdb70a0e70e55bf41c015fe3d0fd8a746813e6d9cf492fd3ae2",
       "tags": [
         "middleware"
       ]
@@ -702,7 +702,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/sun-panel/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/sun-panel/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/sun-panel/README.md",
-      "content_hash": "8f29e2de16d41ecb5f6031298dacd302bd4cd969b46fe9d64cce8ccf259d241c",
+      "content_hash": "ee318c6bce0e8e24f66676291854c8274112e8eeca00b50fb89182db93b1b0ea",
       "tags": [
         "tool"
       ]
@@ -716,21 +716,21 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/twikoo/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/twikoo/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/twikoo/README.md",
-      "content_hash": "be7a4dc3731428d7e450c6c7db68466b3da302a0ad0e41ad503b605386aa673d",
+      "content_hash": "97bcd0ac64ef92179bd1cfbd2135150158b995d9dd86e781391eb4ab22372b6c",
       "tags": [
         "tool"
       ]
     },
     {
       "id": "uptime-kuma",
-      "name": "Uptime Kuma 2.5.13",
+      "name": "Uptime Kuma 2.5.14",
       "description": "一款精美的自托管监控工具。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。",
-      "version": "2.5.13",
+      "version": "2.5.14",
       "author": "1Panel-dev / Arcane AppStore CN",
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/uptime-kuma/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/uptime-kuma/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/uptime-kuma/README.md",
-      "content_hash": "b101744fd54dd38ffb9bd99b0a2813af89594af40bd75b1cab7ff940442ae619",
+      "content_hash": "394f67c754187f6fa771d66c13b1cdb62983697da3550e1e45ceb14ecf44f151",
       "tags": [
         "tool"
       ]
@@ -744,7 +744,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/valkey/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/valkey/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/valkey/README.md",
-      "content_hash": "edff8ff2bafeaab68a740ff9a2d7398bb9b601a766dd49bc28066066e5f93ae8",
+      "content_hash": "4ffb8a11c70b07f3736e6dbadfe7f8ceba6d5a059a0e0b48ecc0eb249c425875",
       "tags": [
         "database"
       ]
@@ -758,21 +758,21 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/vane/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/vane/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/vane/README.md",
-      "content_hash": "d9f2171d79884a23a74f8adf82827ded3046e5a9c266e490826a7fc951d00eb5",
+      "content_hash": "b0728602fd3c5c3c19ba1d1607535843cb76070f4ec39a6acd039de5b0af5c8d",
       "tags": [
         "ai"
       ]
     },
     {
       "id": "web-check",
-      "name": "Web-Check 2.4.10",
+      "name": "Web-Check 2.4.12",
       "description": "用于分析任何网站的多合一 OSINT 工具。首次使用请修改 .env；默认仅监听 127.0.0.1。需要内网访问时，将 BIND_IP 改为宿主机内网 IP 并限制访问。",
-      "version": "2.4.10",
+      "version": "2.4.12",
       "author": "1Panel-dev / Arcane AppStore CN",
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/web-check/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/web-check/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/web-check/README.md",
-      "content_hash": "82bacf4a08fe6133e79cd17004d2f51093bca38f3f7d296a0d0d63eed7349a99",
+      "content_hash": "b3c8c7d0fc2ffaf7aef3e8d58f5854a69580f626a7eef839f7654e8e977f7058",
       "tags": [
         "tool"
       ]
@@ -786,7 +786,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/wechatmarkdowneditor/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/wechatmarkdowneditor/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/wechatmarkdowneditor/README.md",
-      "content_hash": "907331b21e3efd640ffed885361704e8fc1e6651512eee6131b940f9d01538cc",
+      "content_hash": "c4482fda8c53016b61cd4f5a15c04b43291eff38aca77b01827160cef477383b",
       "tags": [
         "tool"
       ]
@@ -800,7 +800,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/yesplaymusic/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/yesplaymusic/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/yesplaymusic/README.md",
-      "content_hash": "3fc220a1405f4df2ee77ebb66cbd88eaea86039c769f9c37547bda1e4e12c57d",
+      "content_hash": "2379affcaf22f6343127eb54a222e848094813d95749a00b242724807d63ca6a",
       "tags": [
         "media"
       ]
@@ -814,7 +814,7 @@
       "compose_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/zabbix-agent/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/zabbix-agent/.env.example",
       "documentation_url": "https://raw.githubusercontent.com/caden-cjs/arcane-appstore-cn/main/dist/templates/zabbix-agent/README.md",
-      "content_hash": "143089a02bf4403699ca841ffb7613c915a8d58d68983b789023de544dfc94f6",
+      "content_hash": "f0701d56e9b5161cf5a52a3a19fc7bf1517b210b40f79c20c75452acebae0265",
       "tags": [
         "tool"
       ]

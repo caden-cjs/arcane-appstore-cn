@@ -1,4 +1,4 @@
-# Adapted from https://github.com/1Panel-dev/appstore/tree/8bab0bba2cca983e53378523a898b4b8249652f1/apps/clawswarm/1.0.5
+# Adapted from https://github.com/1Panel-dev/appstore/tree/a512f758495f113775f465d14b326a1c931e4b6b/apps/clawswarm/1.0.5
 services:
   clawswarm:
     image: 1panel/clawswarm:v1.0.5

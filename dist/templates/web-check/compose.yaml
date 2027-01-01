@@ -1,7 +1,7 @@
-# Adapted from https://github.com/1Panel-dev/appstore/tree/8bab0bba2cca983e53378523a898b4b8249652f1/apps/web-check/2.4.10
+# Adapted from https://github.com/1Panel-dev/appstore/tree/a512f758495f113775f465d14b326a1c931e4b6b/apps/web-check/2.4.12
 services:
   web-check:
-    image: lissy93/web-check:2.4.11
+    image: lissy93/web-check:2.4.12
     restart: always
     ports:
     - ${BIND_IP:-127.0.0.1}:${PANEL_APP_PORT_HTTP}:3000
